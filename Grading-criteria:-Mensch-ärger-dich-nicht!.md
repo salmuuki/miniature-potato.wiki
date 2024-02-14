@@ -79,25 +79,28 @@ Nur in der Klasse Dice wird random verwendet
 ## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
 
 # Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)
-<!-- Which parts of your project are you proud of and why (describe, analyse, link) -->
-<!-- Where were the problems with your implementation, timeline, functionality, team management (describe, analyse, reflect from past to future, link if relevant) -->
 
+Der Code zeigt eine erfolgreiche Implementierung einer grafischen Benutzeroberfläche mithilfe der Pygame-Bibliothek. Die Struktur des Codes ist gut durchdacht, mit klar definierten Klassen für Spielobjekte wie Spielbrett, Würfel, Figuren und Spieler. Dies deutet darauf hin, dass die Entwickler in der Lage sind, komplexe Problemstellungen zu analysieren und entsprechende Programme zu entwerfen.
 
 
 ## Kenntnisse in prozeduraler Programmierung:
 
 # - Algorithmenbeschreibung
-
+Die Implementierung von Algorithmen zur Steuerung der Spiellogik, insbesondere das Bewegen der Figuren basierend auf dem Würfelergebnis, zeigt ein tiefes Verständnis für algorithmische Problemlösungen.
 # - Datentypen
-
+Der Code verwendet effektiv verschiedene Datentypen für Spieler, Spielobjekte und Textinformationen. Dies zeigt ein Verständnis für die korrekte Verwendung von Datentypen in verschiedenen Kontexten.
 # - E/A-Operationen und Dateiverarbeitung
-
+Die Integration von Dateien für Bildressourcen, wie das Laden von Spielfeld- und Würfelbildern, zeigt Kenntnisse in E/A-Operationen und Dateiverarbeitung. Dies trägt zur visuellen Gestaltung des Spiels bei.
 # - Operatoren
-
+Operatoren werden angemessen eingesetzt, sowohl für mathematische Berechnungen als auch für bedingte Anweisungen. Dies deutet auf eine solide Beherrschung von Python-Operatoren hin.
 # - Kontrollstrukturen
-
+Die Verwendung von Schleifen und bedingten Anweisungen für die Ereignisverarbeitung und die Spiellogik ist korrekt und gut strukturiert. Dies zeigt die Fähigkeit zur effektiven Steuerung des Programmflusses.
 # - Funktionen
-
+Funktionen werden zur Modularisierung von Aufgaben verwendet, z.B. für das Zeichnen von Text oder das Rollen des Würfels. Dies trägt zur Lesbarkeit und Wartbarkeit des Codes bei.
 # - Stringverarbeitung
-
+Der Code nutzt Strings effektiv für Spielerinformationen und Anzeigetexte, was auf ein gutes Verständnis der Stringverarbeitung in Python hinweist.
 # - Strukturierte Datentypen
+Die Verwendung von Klassen für die Erstellung strukturierter Datentypen (Spielobjekte) zeigt einen ansprechenden Ansatz für die Organisation des Codes. Dies erleichtert die Wartung und Erweiterung des Programms.
+
+# Allgemeines
+Insgesamt zeigt der Code eine solide prozedurale Programmierung und ein tiefes Verständnis der relevanten Konzepte. Die klare Struktur, die Verwendung von Klassen, die angemessene Nutzung von Datentypen und die erfolgreiche Umsetzung von Algorithmen deuten auf fortgeschrittene Programmierfähigkeiten hin. Als Verbesserung könnte die Hinzufügung von Kommentaren und Dokumentation dazu beitragen, den Code noch verständlicher zu machen. 
