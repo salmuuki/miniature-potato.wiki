@@ -62,19 +62,6 @@ Nur in der Klasse Dice wird random verwendet
 <img width="360" alt="4" src="https://github.com/salmuuki/miniature-potato/assets/152898241/c9dbf3a7-e0a1-4dc6-9942-e4f70bcbaff3">
 
 
-## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
-
-# Die Studierenden können ihre Software erläutern und begründen. (5)
-<!-- Jeder in der Gruppe: You have helped someone else and taught something to a fellow student (get a support message from one person) -->
-
-# Sie können existierenden Code analysieren und beurteilen. (5)
-<!-- Pro Gruppe:You have critiqued another group project. Link to your critique here (another wiki page on your git) and link the project in the critique, use these evaluation criteria to critique the other project. Make sure they get a top grade after making the suggested changes -->
-
-# Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
-<!-- Which technology did you learn outside of the teacher given input -->
-<!-- Did you or your group get help from someone in the classroom (get a support message here from the person who helped you) -->
-
-
 
 ## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
 
